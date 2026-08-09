@@ -1,18 +1,13 @@
 {
   "builds": [
     {
-      "src": "next.config.mjs",
+      "src": "package.json",
       "use": "@vercel/next",
       "config": {
         "target": "serverless"
       }
     }
   ],
-  "functions": {
-    "api/**/*.js": {
-      "runtime": "nodejs20.x"
-    }
-  },
   "env": {
     "NEXT_TELEMETRY_DISABLED": "1"
   }
