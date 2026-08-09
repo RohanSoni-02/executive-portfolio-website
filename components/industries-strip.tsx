@@ -90,11 +90,11 @@ export default function IndustriesStrip() {
     >
       {/* Industry ticker bar */}
       <div
-        className="py-5 border-b"
+        className="py-3 border-b"
         style={{ borderColor: 'var(--border)' }}
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
-          <div className="flex flex-wrap items-center gap-x-8 gap-y-3">
+          <div className="flex flex-nowrap items-center gap-x-4 gap-y-0 overflow-x-auto">
             <span
               className="text-[10px] tracking-[0.22em] uppercase shrink-0 mr-2"
               style={{ color: 'var(--gold)' }}
@@ -114,7 +114,7 @@ export default function IndustriesStrip() {
                 </span>
                 {i < industryData.length - 1 && (
                   <span
-                    className="ml-4 hidden sm:block w-px h-3 self-center"
+                    className="ml-2 hidden sm:block w-px h-3 self-center"
                     style={{ backgroundColor: 'var(--border)' }}
                     aria-hidden="true"
                   />
@@ -126,9 +126,9 @@ export default function IndustriesStrip() {
       </div>
 
       {/* Value pillars */}
-      <div className="py-20 lg:py-24">
+      <div className="py-10 lg:py-12">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
-          <RevealSection className="mb-12">
+          <RevealSection className="mb-6">
             <p
               className="text-xs tracking-[0.25em] uppercase"
               style={{ color: 'var(--gold)' }}
@@ -136,23 +136,23 @@ export default function IndustriesStrip() {
               What I Bring
             </p>
           </RevealSection>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
             {valuePillars.map((pillar, i) => (
               <RevealSection key={i} delay={(i + 1) as 1 | 2 | 3}>
                 <div
-                  className="border-t pt-8"
+                  className="border-t pt-6"
                   style={{ borderColor: 'var(--border)' }}
                 >
                   {/* Roman numeral */}
                   <span
-                    className="font-serif text-5xl font-bold block mb-6 leading-none select-none"
+                    className="font-serif text-5xl font-bold block mb-4 leading-none select-none"
                     style={{ color: 'var(--gold)' }}
                     aria-hidden="true"
                   >
                     {pillar.number}
                   </span>
                   <h3
-                    className="font-serif text-lg leading-snug mb-4"
+                    className="font-serif text-lg leading-snug mb-3"
                     style={{ color: 'var(--foreground)', fontWeight: 600 }}
                   >
                     {pillar.heading}

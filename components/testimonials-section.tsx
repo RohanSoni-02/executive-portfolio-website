@@ -59,7 +59,7 @@ export default function TestimonialsSection() {
             className="text-xs tracking-[0.25em] uppercase font-medium"
             style={{ color: 'var(--gold)' }}
           >
-            06
+            07
           </span>
           <span
             className="h-px flex-1 max-w-[3rem]"
