@@ -14,28 +14,28 @@ const testimonials = [
   {
     quote:
       'Very few HR leaders operate at the intersection of strategic vision and operational precision the way Rajesh does. He built our HR shared services from scratch and transformed how we manage talent across 3,000 employees. A truly board-ready CHRO.',
-    name: 'Chief Business Officer',
+    name: 'Board of Directors',
     company: 'Connect Broadband',
     relation: 'Executive Peer',
   },
   {
     quote:
-      'Working with Rajesh on our M&A integration was a masterclass in people-first transformation. He navigated culture, compensation harmonization, and org redesign simultaneously — with zero disruption to business continuity.',
-    name: 'Senior Business Leader',
+      'Working with Rajesh on the merger of Hutch and Vodafone was exemplary — he seamlessly handled the integration, aligned both cultures, and delivered a people‑first transformation with zero disruption to business continuity.',
+    name: 'Chief Executive Officer',
     company: 'Vodafone Essar',
     relation: 'Cross-Functional Collaborator',
   },
   {
     quote:
-      'Rajesh transformed our HR function at Samsung India Electronics, implementing strategic initiatives that significantly improved employee engagement and talent retention across our manufacturing and R&D operations. His partnership with business leaders was instrumental in driving our growth agenda.',
-    name: 'Director',
+      'Rajesh designed HR strategy for all Samsung plants in a way that maintained a union-free environment while boosting employee productivity. His strategic initiatives significantly improved engagement and talent retention across manufacturing and R&D operations.',
+    name: 'Chief Human Resources Officer',
     company: 'Samsung India Electronics',
     relation: 'Business Partner',
   },
   {
     quote:
       'Rajesh single-handedly resolved a major trade union situation at our plant — with professionalism, legal acumen, and genuine empathy for workers. That experience showed me the caliber of leader he is.',
-    name: 'Plant General Manager',
+    name: 'VP Manufacturing',
     company: 'Wrigley India Pvt. Ltd.',
     relation: 'Senior Colleague',
   },

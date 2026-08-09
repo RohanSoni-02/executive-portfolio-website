@@ -111,7 +111,7 @@ export default function Hero() {
           >
             32+ years of progressive HR leadership. Trusted advisor to Promoters
             and the Board. Driving people strategy, organizational
-            transformation, and business growth across multi-company groups.
+            transformation, and business growth across multi-company group.
           </p>
 
           {/* Stat pills */}
