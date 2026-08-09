@@ -113,7 +113,7 @@ export default function ContactFooter() {
                   </svg>
                 </a>
                 <a
-                  href="/rajesh-soni-cv.pdf"
+                  href="/Rajesh Soni HR.pdf"
                   download
                   className="inline-flex items-center gap-3 px-8 py-4 text-sm tracking-[0.1em] uppercase font-medium rounded border transition-all duration-200"
                   style={{

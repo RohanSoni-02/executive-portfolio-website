@@ -194,7 +194,7 @@ export default function Hero() {
           </a>
 
           <a
-            href="/rajesh-soni-cv.pdf"
+            href="/Rajesh Soni HR.pdf"
             download
             className="inline-flex items-center gap-2 px-7 py-3.5 text-sm tracking-[0.1em] uppercase font-medium border rounded transition-colors duration-200 text-muted-foreground hover:text-foreground"
             style={{ borderColor: 'var(--border)' }}

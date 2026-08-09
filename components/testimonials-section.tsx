@@ -22,8 +22,15 @@ const testimonials = [
     quote:
       'Working with Rajesh on our M&A integration was a masterclass in people-first transformation. He navigated culture, compensation harmonization, and org redesign simultaneously — with zero disruption to business continuity.',
     name: 'Senior Business Leader',
-    company: 'Group Entity',
+    company: 'Vodafone Essar',
     relation: 'Cross-Functional Collaborator',
+  },
+  {
+    quote:
+      'Rajesh transformed our HR function at Samsung India Electronics, implementing strategic initiatives that significantly improved employee engagement and talent retention across our manufacturing and R&D operations. His partnership with business leaders was instrumental in driving our growth agenda.',
+    name: 'Director',
+    company: 'Samsung India Electronics',
+    relation: 'Business Partner',
   },
   {
     quote:
@@ -52,7 +59,7 @@ export default function TestimonialsSection() {
             className="text-xs tracking-[0.25em] uppercase font-medium"
             style={{ color: 'var(--gold)' }}
           >
-            &#8212;
+            06
           </span>
           <span
             className="h-px flex-1 max-w-[3rem]"

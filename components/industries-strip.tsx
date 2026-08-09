@@ -86,18 +86,18 @@ export default function IndustriesStrip() {
   return (
     <section
       aria-label="Industries and value proposition"
-      style={{ backgroundColor: 'oklch(0.96 0.012 245)' }}
+      style={{ backgroundColor: 'var(--surface)' }}
     >
       {/* Industry ticker bar */}
       <div
         className="py-5 border-b"
-        style={{ borderColor: 'oklch(0.18 0.012 245 / 10%)' }}
+        style={{ borderColor: 'var(--border)' }}
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
           <div className="flex flex-wrap items-center gap-x-8 gap-y-3">
             <span
               className="text-[10px] tracking-[0.22em] uppercase shrink-0 mr-2"
-              style={{ color: 'oklch(0.46 0.014 245)' }}
+              style={{ color: 'var(--gold)' }}
             >
               Industries
             </span>
@@ -108,14 +108,14 @@ export default function IndustriesStrip() {
                 </span>
                 <span
                   className="text-xs tracking-wide whitespace-nowrap"
-                  style={{ color: 'oklch(0.28 0.014 245)' }}
+                  style={{ color: 'var(--muted-foreground)' }}
                 >
                   {ind.label}
                 </span>
                 {i < industryData.length - 1 && (
                   <span
                     className="ml-4 hidden sm:block w-px h-3 self-center"
-                    style={{ backgroundColor: 'oklch(0.18 0.012 245 / 20%)' }}
+                    style={{ backgroundColor: 'var(--border)' }}
                     aria-hidden="true"
                   />
                 )}
@@ -141,25 +141,25 @@ export default function IndustriesStrip() {
               <RevealSection key={i} delay={(i + 1) as 1 | 2 | 3}>
                 <div
                   className="border-t pt-8"
-                  style={{ borderColor: 'oklch(0.18 0.012 245 / 18%)' }}
+                  style={{ borderColor: 'var(--border)' }}
                 >
                   {/* Roman numeral */}
                   <span
                     className="font-serif text-5xl font-bold block mb-6 leading-none select-none"
-                    style={{ color: 'oklch(0.18 0.012 245 / 8%)' }}
+                    style={{ color: 'var(--gold)' }}
                     aria-hidden="true"
                   >
                     {pillar.number}
                   </span>
                   <h3
                     className="font-serif text-lg leading-snug mb-4"
-                    style={{ color: 'oklch(0.18 0.012 245)', fontWeight: 600 }}
+                    style={{ color: 'var(--foreground)', fontWeight: 600 }}
                   >
                     {pillar.heading}
                   </h3>
                   <p
                     className="text-sm leading-relaxed"
-                    style={{ color: 'oklch(0.40 0.014 245)' }}
+                    style={{ color: 'var(--muted-foreground)' }}
                   >
                     {pillar.body}
                   </p>
